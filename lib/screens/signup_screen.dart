@@ -25,7 +25,7 @@ class SigninScreen extends StatelessWidget {
             SizedBox(height: screenHeight * .1),
             CostomTexrFiled(
               onChanged: (val) {},
-              icon: Icons.email,
+              icon: Icons.person,
               title: 'Enter your name',
               validator: (p0) {
                 if (p0 == null || p0.isEmpty) {
