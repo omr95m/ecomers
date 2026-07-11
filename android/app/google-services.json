@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1094527029682",
+    "project_id": "ecomers-2ed53",
+    "storage_bucket": "ecomers-2ed53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094527029682:android:77a200378b42eebdcf54ab",
+        "android_client_info": {
+          "package_name": "com.example.ecomers_"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPPTxwSl4VfWJrZUdJUi1YYyGGOFkTp_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
