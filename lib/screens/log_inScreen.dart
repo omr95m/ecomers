@@ -1,14 +1,19 @@
 import 'package:ecomers_/consts.dart';
+import 'package:ecomers_/screens/home_page.dart';
 import 'package:ecomers_/screens/signup_screen.dart';
+import 'package:ecomers_/services/service.dart';
 import 'package:ecomers_/widgets/app_logo.dart';
 import 'package:ecomers_/widgets/text_filed.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 class LogInScreen extends StatelessWidget {
   static String pageRoute = 'loginScreen';
   LogInScreen({super.key});
   final GlobalKey<FormState> _globalKey = GlobalKey<FormState>();
   String email = '', password = '';
+  Auth auth = Auth();
 
   @override
   Widget build(BuildContext context) {
@@ -59,26 +64,51 @@ class LogInScreen extends StatelessWidget {
                   borderRadius: BorderRadius.circular(30),
                 ),
                 color: Colors.black,
-                onPressed: () {
+                onPressed: () async {
                   if (_globalKey.currentState!.validate()) {
-                    Navigator.pushNamed(context, SigninScreen.id);
-                    print('xxxxx');
+                    _globalKey.currentState!.save();
+                    try {
+                      await auth.login(email, password);
+                      Navigator.pushNamed(context, HomePage.screenRout);
+                    } on FirebaseAuthException catch (e) {
+                      print(e.toString());
+                      ScaffoldMessenger.of(
+                        context,
+                      ).showSnackBar(SnackBar(content: Text(e.toString())));
+                    }
                   }
                 },
-                child: Text('login', style: TextStyle(color: Colors.white)),
+                child: Text('Signin', style: TextStyle(color: Colors.white)),
               ),
             ),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text('dont have an acount?'),
                 GestureDetector(
                   onTap: () {
-                    Navigator.pushNamed(context, SigninScreen.id);
+                    Navigator.pushNamed(context, SignupScreen.id);
                   },
                   child: Text(
                     'click here',
                     style: TextStyle(color: Colors.blue, fontSize: 16),
+                  ),
+                ),
+              ],
+            ),
+            Row(
+              children: [
+                Expanded(
+                  child: GestureDetector(
+                    onTap: () {},
+                    child: Text('log in as a user', style: TextStyle()),
+                  ),
+                ),
+                Expanded(
+                  child: GestureDetector(
+                    onTap: () {},
+                    child: Text('log in as admin', style: TextStyle()),
                   ),
                 ),
               ],

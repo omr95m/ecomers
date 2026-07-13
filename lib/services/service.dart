@@ -10,7 +10,7 @@
 //     final userCredential=await _auth.signInWithEmailAndPassword(email: email, password: password);
 //     return userCredential;
 //   }
-  
+
 // }
 import 'package:firebase_auth/firebase_auth.dart';
 
@@ -26,11 +26,8 @@ class Auth {
       );
       return userCredential;
     } on FirebaseAuthException catch (e) {
-      // هنا يمكنك طباعة الخطأ أو إظهاره للمستخدم (مثلاً: الإيميل مستخدم مسبقاً)
-      print('خطأ في التسجيل: ${e.message}');
-      rethrow; // لإرسال الخطأ للواجهة وعرضه في الـ UI
+      rethrow;
     } catch (e) {
-      print('خطأ غير متوقع: $e');
       return null;
     }
   }
@@ -44,11 +41,8 @@ class Auth {
       );
       return userCredential;
     } on FirebaseAuthException catch (e) {
-      // هنا يظهر خطأ إذا كانت كلمة المرور خاطئة أو الإيميل غير موجود
-      print('خطأ في تسجيل الدخول: ${e.message}');
       rethrow;
     } catch (e) {
-      print('خطأ غير متوقع: $e');
       return null;
     }
   }
