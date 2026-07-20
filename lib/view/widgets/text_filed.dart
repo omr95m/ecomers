@@ -3,14 +3,14 @@ import 'package:flutter/material.dart';
 
 class CostomTexrFiled extends StatelessWidget {
   final String title;
-  final IconData icon;
+  final IconData? icon;
   final Function(String)? onChanged;
   final String? Function(String?)? validator;
   const CostomTexrFiled({
     super.key,
     required this.onChanged,
     required this.title,
-    required this.icon,
+     this.icon,
     this.validator,
   });
 

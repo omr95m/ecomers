@@ -1,8 +1,10 @@
-import 'package:ecomers_/provider/admin_provider.dart';
-import 'package:ecomers_/provider/model_hud.dart';
-import 'package:ecomers_/screens/home_page.dart';
-import 'package:ecomers_/screens/log_inScreen.dart';
-import 'package:ecomers_/screens/signup_screen.dart';
+import 'package:ecomers_/viewModel/provider/admin_provider.dart';
+import 'package:ecomers_/viewModel/provider/model_hud.dart';
+import 'package:ecomers_/view/screens/add_productScreem.dart';
+import 'package:ecomers_/view/screens/admin_screen.dart';
+import 'package:ecomers_/view/screens/home_page.dart';
+import 'package:ecomers_/view/screens/log_inScreen.dart';
+import 'package:ecomers_/view/screens/signup_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:provider/provider.dart';
@@ -35,6 +37,12 @@ class Ecomers extends StatelessWidget {
           SignupScreen.id: (context) => SignupScreen(),
           HomePage.screenRout: (context) {
             return HomePage();
+          },
+          AdminScreen.screenRout: (context) {
+            return AdminScreen();
+          },
+          AddProductscreem.screenRout: (context) {
+            return AddProductscreem();
           },
         },
       ),

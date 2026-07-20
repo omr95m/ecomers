@@ -1,9 +1,9 @@
 import 'package:ecomers_/consts.dart';
-import 'package:ecomers_/provider/model_hud.dart';
-import 'package:ecomers_/screens/home_page.dart';
-import 'package:ecomers_/services/service.dart';
-import 'package:ecomers_/widgets/app_logo.dart';
-import 'package:ecomers_/widgets/text_filed.dart';
+import 'package:ecomers_/viewModel/provider/model_hud.dart';
+import 'package:ecomers_/view/screens/home_page.dart';
+import 'package:ecomers_/viewModel/services/service.dart';
+import 'package:ecomers_/view/widgets/app_logo.dart';
+import 'package:ecomers_/view/widgets/text_filed.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';

@@ -3,7 +3,6 @@ plugins {
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
     
-    // التعديل هنا: قمنا بتغيير السطر لتطبيق الحزمة مباشرة داخل الـ app بدون "version" أو "apply false"
     id("com.google.gms.google-services")
     
     id("com.google.firebase.appdistribution") version "5.1.1" apply false
