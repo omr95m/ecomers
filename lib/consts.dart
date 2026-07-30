@@ -7,4 +7,4 @@ const String productPrice = 'ProductPrice ';
 const String productDescreption = 'ProductDescreption';
 const String productCategory = 'ProductCategory';
 const String productLocation = 'ProductLocation';
-const String  productColection='ProductColction';
+const String  productColection='productColection';

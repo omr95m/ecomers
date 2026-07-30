@@ -11,7 +11,12 @@ class FireStorClass {
       productPrice: product.price,
       productDescreption: product.descreption,
       productCategory: product.category,
-      productColection: product.location,
+      productLocation: product.location,
     });
+  }
+
+  Stream<QuerySnapshot> loadProduct()  { 
+    return _fireStor.collection(productColection).snapshots();
+    
   }
 }

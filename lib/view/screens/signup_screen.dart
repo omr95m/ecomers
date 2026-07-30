@@ -92,7 +92,8 @@ class SignupScreen extends StatelessWidget {
                       try {
                         await auth.siginUp(email, password);
                         Navigator.pushNamed(context, HomePage.screenRout);
-                      } on FirebaseAuthException catch (e) {
+                      } 
+                      on FirebaseAuthException catch (e) {
                         print(e.toString());
                         ScaffoldMessenger.of(
                           context,

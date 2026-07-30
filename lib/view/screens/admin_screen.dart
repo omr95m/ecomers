@@ -1,5 +1,6 @@
 import 'package:ecomers_/consts.dart';
 import 'package:ecomers_/view/screens/add_productScreem.dart';
+import 'package:ecomers_/view/screens/edite_screen.dart';
 import 'package:flutter/material.dart';
 
 class AdminScreen extends StatelessWidget {
@@ -17,7 +18,7 @@ class AdminScreen extends StatelessWidget {
             customButton('Add Product', () {
               Navigator.pushNamed(context, AddProductscreem.screenRout);
             }),
-            customButton('Edite Product', () {}),
+            customButton('Edite Product', () {  Navigator.pushNamed(context, EditeScreen.screenRout);}),
             customButton('View Orders', () {}),
           ],
         ),

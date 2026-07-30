@@ -99,7 +99,7 @@ class _AddProductscreemState extends State<AddProductscreem> {
                         location: location,
                       ),
                     );
-                    print('xxxxxxx');
+                 Navigator.pop(context);
                   }
                 },
                 child: Text('Add product'),
